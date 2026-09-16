@@ -4,6 +4,16 @@ All notable changes to EduTutor AI Community.
 
 ---
 
+## [v0.2.2] — 2026-09-16
+
+### Maintenance
+- 每周轮转维护：文档与代码健康度检查通过（README / CONTRIBUTING / CHANGELOG / .gitignore / requirements / LICENSE 齐全）
+- 根目录与 edututor-ai/ 双层文档同步核验
+- 技术栈核对：Spring AI 2.0.0 + Spring Boot 4.0.0 + JDK 21 + PGVector RAG + Ollama (qwen2.5:7b / nomic-embed-text)
+- README 补充系统架构图与 License 说明（Apache-2.0）
+
+---
+
 ## [v1.1.0] — 2026-08-03
 
 ### Fixed
