@@ -2,6 +2,13 @@
 
 > 完整变更日志请参阅 [edututor-ai/CHANGELOG.md](edututor-ai/CHANGELOG.md)
 
+## v0.2.2 (2026-09-16)
+
+### 🔄 每周轮转维护
+- 例行代码与文档完整性检查通过
+- 内层 README 补齐系统架构图与 License 章节（Apache-2.0）
+- 技术栈核对：Spring AI 2.0.0 + Spring Boot 4.0.0 + JDK 21 + PGVector RAG
+
 ## v0.2.1 (2026-08-25)
 
 ### 🔄 每周轮转维护
