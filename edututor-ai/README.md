@@ -103,3 +103,44 @@ git add .
 git commit -m "Initial commit: EduTutor AI Community"
 gh repo create edututor-ai --public --source=. --remote=origin --push
 ```
+
+## 系统架构
+
+```
+┌──────────────────────────────────────────────────────┐
+│                     Client Layer                      │
+│    REST API (Spring Boot) · WebSocket (SSE流式)       │
+└───────────────────┬──────────────────────────────────┘
+                    │
+┌───────────────────▼──────────────────────────────────┐
+│                 Agent Layer                           │
+│  ┌──────────┐  ┌──────────┐  ┌──────────────────┐   │
+│  │  Tutor   │  │  Grader  │  │  Study Planner   │   │
+│  │  Agent   │  │  Agent   │  │     Agent        │   │
+│  └────┬─────┘  └────┬─────┘  └───────┬──────────┘   │
+│       │             │                │              │
+│  ┌────▼─────────────▼────────────────▼──────────┐   │
+│  │           Tool Calling Layer                  │   │
+│  │  MathSolver · EssayGrader · KnowledgeSearch   │   │
+│  │  · StudyPlan                                  │   │
+│  └───────────────────┬──────────────────────────┘   │
+│                      │                              │
+│  ┌───────────────────▼──────────────────────────┐   │
+│  │           RAG Layer (PGVector)                │   │
+│  │  教材知识库 · 习题库 · 作文模板 · 教学大纲     │   │
+│  └───────────────────┬──────────────────────────┘   │
+└──────────────────────┼────────────────────────────┘
+                       │
+┌──────────────────────▼────────────────────────────┐
+│              Infrastructure Layer                   │
+│  PostgreSQL (PGVector) · Redis · Minio · Ollama    │
+└────────────────────────────────────────────────────┘
+```
+
+> 📖 详细架构见 [docs/architecture.md](docs/architecture.md)
+
+## License
+
+Apache License 2.0 — 详见 [LICENSE](LICENSE)。
+
+> 本社区版仅用于技术研究，不构成专业教学建议。
